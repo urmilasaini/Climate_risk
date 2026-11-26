@@ -10,7 +10,7 @@
 ---
 
 ### 📍 Quick Navigation
-[⚡ 60s Quickstart](#-quickstart) • [📊 Key Metrics](#-key-metrics-at-a-glance) • [🗺️ Architecture](#️-system-architecture) • [📈 Visual Exhibits](#-visual-analytics-showcase) • [💼 Resume Points](#-resume-ready-bullet-points)
+[⚡ 60s Quickstart](#-quickstart) • [📊 Key Metrics](#-key-metrics-at-a-glance) • [🗺️ Architecture](#️-system-architecture) • [📈 Visual Exhibits](#-visual-analytics-showcase) • [📁 Directory Layout](#-repository-organization)
 
 ---
 
@@ -139,20 +139,6 @@ jupyter lab notebooks/climate_risk_analytics.ipynb
 
 ### 5. View Executive Dashboard
 Open [`outputs/dashboard/index.html`](outputs/dashboard/index.html) directly in any web browser for an interactive dashboard overview.
-
----
-
-## 💼 Resume-Ready Bullet Points
-
-Copy and paste these quantifiable bullet points directly into your resume under **Projects** or **Work Experience**:
-
-```markdown
-• Developed ClimateRisk, an institutional-grade quantitative asset allocation platform (ACT-PROM v1.0) evaluating transition and physical risk for Southeast Asian equities and debt.
-• Built a 10-year climate-adjusted Discounted Cash Flow (DCF) model under NGFS Phase IV carbon price trajectories ($25–$140/t), modeling electricity tariff pass-through elasticity and enterprise value sensitivities (-24.5% to -50.2%).
-• Implemented a 25,000-draw Monte Carlo simulation for extreme heat risks on an $85M data centre asset, reducing Expected Annual Loss by 86.4% ($3.82M to $0.52M) via liquid cooling adaptation and parametric insurance structuring.
-• Designed a multi-factor portfolio rebalancing algorithm (ESG governance, carbon intensity, physical resilience), optimizing active weights (+6.0%/-6.0%) and reducing overall portfolio WACI by 14.8%.
-• Automated end-to-end reproducible Python pipeline with automated unit testing and an interactive executive HTML analytics dashboard.
-```
 
 ---
 
